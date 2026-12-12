@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="logos/baliram-mark.webp" type="image/webp">
+<title>Lahkar Group</title>
+<meta name="description" content="Lahkar Group of Enterprises: a Tezpur family business since 1947. Home of Spring Valley bakery, restaurant and dairy, with units across Tezpur, Balipara, Rangapara, Jamuguri, Biswanath Chariali and Guwahati.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a proud, warm family-business website, whole from nav to footer
+   IDEA   the Assamese gamosa: off-white cloth with woven red borders
+   PICTURE a muted morning scene over Tezpur: Brahmaputra, grey hills, straw fields, the family mill
+   COLOUR warm paper #ebe5d8 and stone grey lead; one vermilion #9f4527 for every red; Bali Ram blue and ochre as small highlights
+   TYPE   Fraunces 700 display + Figtree text
+   LAYOUT title across the top with figures to its right, scene full-bleed beneath; phone: title, scene, figures */
+:root{color-scheme:light;--paper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='t' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.045' numOctaves='5' seed='3' stitchTiles='stitch'/%3E%3CfeDiffuseLighting lighting-color='%23fff' surfaceScale='1.6'%3E%3CfeDistantLight azimuth='45' elevation='58'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Cfilter id='m' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.007' numOctaves='3' seed='8' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .78  0 0 0 0 .72  0 0 0 0 .6  0 0 0 .7 -.1'/%3E%3C/filter%3E%3Crect width='480' height='480' fill='%23fff'/%3E%3Crect width='480' height='480' filter='url(%23t)' opacity='.6'/%3E%3Crect width='480' height='480' filter='url(%23m)'/%3E%3C/svg%3E");--bg:#ebe5d8;--ink:#2a2826;--soft:#57524b;--red:#9f4527;--slate:light-dark(#3a3f44,#d9dbdd);--blue:light-dark(#4a8fc0,#7db6de);--gold:#c49a45;--panel:#e3dccd;--line:#cfc6b4;--card:light-dark(#ffffff,#232527);--sky1:light-dark(#f2eee6,#22262b);--sky2:light-dark(#dde6ec,#2c3540);--hill1:light-dark(#cdd1d3,#3a4047);--hill2:light-dark(#b2b8bc,#30363c);--river:light-dark(#a9cbe2,#3d5a70);--tea1:light-dark(#b9ae99,#3b3832);--tea2:light-dark(#cfc5b1,#48443b);--sun:light-dark(#e2b75a,#e9e6df)}
+:root[data-theme]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg) var(--paper);background-blend-mode:multiply;color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px);color:var(--red)}h3{font-size:22px}
+p{margin:0 0 1em;max-width:66ch}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(10px,1.5vw,22px) clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.weave{height:33px;margin-block:4px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1600' height='33' viewBox='0 0 1600 33'%3E%3Cfilter id='w' x='-1%25' y='-60%25' width='102%25' height='220%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008 .12' numOctaves='3' seed='4' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='3.4' xChannelSelector='R' yChannelSelector='G' result='d1'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.12 .6' numOctaves='2' seed='2' result='f'/%3E%3CfeDisplacementMap in='d1' in2='f' scale='1.4' xChannelSelector='R' yChannelSelector='G' result='d'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .05' numOctaves='3' seed='11' result='t'/%3E%3CfeColorMatrix in='t' values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.4 .2' result='ta'/%3E%3CfeComposite in='d' in2='ta' operator='in'/%3E%3C/filter%3E%3Cg fill='none' stroke='%239f4527' stroke-linecap='round' filter='url(%23w)'%3E%3Cpath d='M-20 6.4 Q89 6.6 178 6.1 Q316 5.6 455 7.2 Q590 6.0 724 6.2 Q848 5.5 971 6.2 Q1095 5.5 1219 7.1 Q1318 7.4 1416 7.2 Q1494 7.3 1571 6.8 Q1669 5.5 1767 7.7' stroke-width='6.5' opacity='1.0'/%3E%3Cpath d='M-20 13.8 Q88 14.6 176 14.6 Q318 15.6 459 13.8 Q603 14.7 747 13.9 Q829 14.7 911 13.6 Q988 14.9 1066 14.5 Q1204 14.3 1342 14.1 Q1486 15.9 1631 14.2' stroke-width='1.2' opacity='0.85'/%3E%3Cpath d='M-20 17.6 Q93 19.2 186 18.0 Q330 17.8 473 18.5 Q586 19.3 700 18.1 Q779 17.2 858 18.3 Q972 17.3 1085 18.5 Q1160 20.1 1235 17.6 Q1376 18.7 1517 19.3 Q1627 18.0 1737 18.2' stroke-width='1.2' opacity='0.85'/%3E%3Cpath d='M-20 26.0 Q128 24.5 256 25.2 Q360 25.9 465 26.3 Q542 26.8 620 25.6 Q764 27.7 907 26.7 Q1013 26.7 1119 26.8 Q1233 24.4 1347 25.9 Q1438 26.4 1530 26.0 Q1628 26.9 1725 25.2' stroke-width='6.5' opacity='1.0'/%3E%3C/g%3E%3C/svg%3E") repeat-x left center/auto 33px}
+.weave:nth-of-type(2n){background-position:-520px center}.weave:nth-of-type(3n){background-position:-1040px center}
+.todo{color:var(--soft);font-style:italic}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script src="units.js"></script>
+<script src="history.js"></script>
+<script src="icons.js"></script>
+<script src="businesses.js"></script>
+</head>
+<body>
+
+<style>
+.mast{display:flex;justify-content:center;padding:28px max(5vw,16px) 8px;max-width:1240px;margin:0 auto;text-align:center}
+.mark{display:flex;flex-direction:column;align-items:center;gap:14px;text-decoration:none}
+.mk{width:auto;height:76px;display:block;filter:saturate(.82) brightness(.97) contrast(.95) drop-shadow(0 3px 4px rgba(42,40,38,.22));mix-blend-mode:multiply;flex:none}
+.nm{display:grid;gap:6px;justify-items:center}
+.name{font-family:Fraunces,serif;font-weight:700;font-size:clamp(24px,3vw,34px);line-height:1.05;letter-spacing:-.02em}
+.tag{font-family:Figtree,system-ui,sans-serif;font-weight:400;font-size:clamp(14px,1.3vw,16px);line-height:1.35;color:var(--soft);letter-spacing:.02em}
+.tabs{position:sticky;top:0;z-index:10;background:var(--bg) var(--paper);background-blend-mode:multiply;border-bottom:1px solid var(--line)}
+.tabrow{display:flex;justify-content:space-between;gap:0 30px;padding:0 max(5vw,16px);max-width:1240px;margin:0 auto;overflow-x:auto;scrollbar-width:none}
+.tabrow::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;text-align:center;padding:13px 0 11px;text-decoration:none;font-weight:500;font-size:15px;color:var(--soft);border-bottom:2px solid transparent}
+.tab:hover{color:var(--ink)}.tab:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tab[aria-current]{color:var(--ink);border-color:var(--red)}
+@media(max-width:600px){.mast{padding-top:18px}.mk{height:60px}.tabrow{gap:0 22px;justify-content:flex-start}.tab{font-size:14px}}
+</style>
+<nav class="tabs" aria-label="Main"><div class="tabrow"><a class="tab" href="#businesses" data-s="businesses">Businesses</a><a class="tab" href="#story" data-s="story">Our story</a><a class="tab" href="#spring-valley" data-s="spring-valley">Spring Valley</a><a class="tab" href="#places" data-s="places">Find us</a><a class="tab" href="#contact" data-s="contact">Contact</a></div></nav>
+<header class="mast">
+  <a class="mark" href="#home"><img class="mk" src="logos/baliram-mark.webp" alt="Bali Ram" width="244" height="305"><span class="nm"><span class="name">Lahkar Group of Enterprises</span><span class="tag">A family business from Tezpur, serving Assam since 1947</span></span></a>
+</header>
+
+<style>
+.hero{padding-top:clamp(8px,2vw,20px)}
+.hero .head{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px clamp(28px,5vw,72px);align-items:end;padding:0 max(5vw,16px) clamp(32px,4vw,48px);max-width:1240px;margin:0 auto;align-items:center}
+.hero .txt{padding-bottom:8px}
+.hero h1{font-size:clamp(26px,3vw,38px);color:var(--red);max-width:20ch}
+.hero .lede{font-size:18px;color:var(--soft);margin:0 auto 32px;text-align:center;text-wrap:balance}
+.hero .figs{text-align:center}.hero .figs div{padding-inline:6px}
+.figs{display:grid;grid-template-columns:repeat(4,auto);justify-content:center;column-gap:clamp(12px,1.6vw,26px);position:relative;padding-top:4px}
+.figs::before{content:"";position:absolute;top:0;left:18%;right:18%;height:1px;background:var(--ink);opacity:.55}
+.figs div{padding:14px 0 4px}
+.figs b{display:block;font-family:Fraunces,serif;font-size:clamp(30px,3.6vw,42px);line-height:1;color:var(--red);white-space:nowrap}
+.figs span{font-size:13px;line-height:1.35;color:var(--soft);display:block;white-space:nowrap}
+.art{position:relative;margin:0;mix-blend-mode:multiply;height:clamp(400px,40vw,540px);-webkit-mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent),linear-gradient(to bottom,transparent,#000 6%,#000 96%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent),linear-gradient(to bottom,transparent,#000 6%,#000 96%,transparent);mask-composite:intersect}
+.art img{width:100%;height:100%;object-fit:cover;object-position:50% 62%;display:block;filter:saturate(.88) contrast(.97)}
+.art .btn{position:absolute;left:50%;bottom:clamp(20px,4vw,40px);transform:translateX(-50%);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit;background:transparent;color:inherit}
+.btn.solid{background:rgba(244,239,228,.62);color:var(--red);box-shadow:0 2px 8px rgba(42,40,38,.16);backdrop-filter:blur(2px)}
+.art .btn{min-height:38px;padding:0 18px;font-size:14px}
+.btn:hover{background:#fffaf0}.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(max-width:1180px){.figs{grid-template-columns:repeat(2,auto);column-gap:40px;row-gap:14px}}
+@media(max-width:760px){.hero .head{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}.figs span{font-size:12px}.art{height:min(115vw,520px)}}
+</style>
+<section class="hero" id="home">
+  <div class="head">
+    <div class="txt">
+      <div class="figs" aria-label="At a glance">
+        <div><b>75+</b><span>years in Tezpur</span></div>
+        <div><b id="figBiz">13</b><span>businesses, one family</span></div>
+        <div><b id="figUnits">8</b><span>Spring Valley units</span></div>
+        <div><b id="figTowns">6</b><span>towns served across Assam</span></div>
+      </div>
+    </div>
+    <figure class="art">
+      <img src="logos/spring-valley-sign.webp" alt="Watercolour of the Spring Valley sign above a flowering bush, with a myna perched on top" width="640" height="1113">
+      <a class="btn solid" href="#find" data-card="find">Find a Spring Valley</a>
+    </figure>
+  </div>
+  <div class="weave" aria-hidden="true"></div>
+</section>
+
+<style>
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px 64px;align-items:end;margin-bottom:36px}
+.sec-head p{color:var(--soft);margin:0;font-size:17px}
+.biz{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.bcard{flex:0 0 calc((100% - 42px)/4);display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 14px;align-content:start;padding:20px 18px;border:1px solid #cfc3a8;border-radius:12px;background:rgba(214,202,178,.45);text-decoration:none;color:inherit;transition:border-color .15s,background .15s,transform .15s}
+.bcard:hover{border-color:var(--red);background:rgba(214,202,178,.7);transform:translateY(-2px)}
+.bcard:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.bcard svg{width:48px;height:48px;grid-row:span 2;opacity:.8;filter:saturate(.75)}
+.bcard h3{font-size:19px;align-self:end;color:#4a4640}
+.bcard p{font-size:14.5px;color:#6b665e;margin:0;line-height:1.5}
+@media(max-width:1100px){.bcard{flex-basis:calc((100% - 28px)/3)}}
+@media(max-width:760px){.bcard{flex-basis:calc((100% - 14px)/2)}}
+@media(max-width:480px){.bcard{flex-basis:100%}}
+@media(max-width:760px){.sec-head{grid-template-columns:minmax(0,1fr)}}
+.feed{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px clamp(28px,5vw,64px);align-items:center;margin-top:clamp(36px,5vw,56px);padding-top:clamp(28px,4vw,40px);border-top:1px solid var(--line)}
+.feed h3{font-size:24px;margin-bottom:10px}
+.feed p{font-size:17px;color:var(--soft);margin:0;max-width:62ch}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:10px;justify-items:start}
+.flow li{font-weight:600;font-size:15px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.35);position:relative}
+.flow li:not(.sv)::after{content:"";position:absolute;left:22px;top:100%;width:1px;height:10px;background:var(--soft)}
+.flow li.sv{font-family:Fraunces,serif;font-size:18px;color:var(--red);border-color:var(--red)}
+@media(max-width:760px){.feed{grid-template-columns:minmax(0,1fr)}.flow{display:flex;flex-wrap:wrap;gap:8px}.flow li::after{display:none}}
+
+</style>
+<section class="band" id="businesses">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>From wheat to bread, from milk to rasgulla, Spring Valley is where it all comes together</h2>
+      <p>The flour for our breads and cakes is milled at our own flour mill, and most of the milk and milk products come from our own dairy. The premium hand-rolled green tea is grown in our small garden here in Tezpur, and Malbhog bananas, Assam's much-loved local variety, are ripened carbide-free in our own ripening unit. So much of what you find at Spring Valley is grown, milled or made by us.</p>
+    </div>
+    <div class="biz" id="bizGrid"></div>
+      </div>
+</section>
+
+
+<div class="weave" aria-hidden="true"></div>
+<style>
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px;align-items:start}
+.time{list-style:none;margin:0;padding:0;position:relative}
+.time::before{content:"";position:absolute;left:102px;top:8px;bottom:8px;width:3px;background:var(--red)}
+.time>li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:0 32px;padding-bottom:26px;position:relative}
+.time>li::after{content:"";position:absolute;left:96px;top:7px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--red)}
+.time>li.past::after{border-color:var(--soft);background:var(--panel)}
+.time b{font-family:Fraunces,serif;font-size:20px;line-height:1.1;white-space:nowrap}
+.time h3{font-size:19px;margin-bottom:4px}
+.time a.tl{color:inherit;text-decoration:none;transition:color .15s}.time a.tl:hover{color:var(--red)}.time a.tl:focus-visible{outline:3px solid var(--gold);outline-offset:2px;color:var(--red)}
+.time p{font-size:15px;color:var(--soft);margin:0}
+.undated{margin:4px 0 0;padding-left:18px;font-size:15px;color:var(--soft);columns:2 200px}.undated span{font-size:13px}.time>li.later::after{border-style:dashed}
+.founder{display:flex;gap:24px;align-items:center;margin-bottom:22px}
+.fport{margin:0;flex:none;width:clamp(120px,14vw,170px);box-shadow:0 3px 10px rgba(42,40,38,.22)}
+.fport img{display:block;width:100%;height:auto}
+.fwrap{flex:none;width:clamp(120px,14vw,170px)}.fwrap .fport{width:100%}
+.fcap{font-size:13px;color:var(--soft);margin:8px 0 0;text-align:center}
+.founder h3{font-size:clamp(22px,2.4vw,28px);line-height:1.15;color:var(--ink);max-width:24ch}
+.quote{margin-top:28px;padding:22px 24px;border-left:6px solid var(--red);background:var(--panel);font-family:Fraunces,serif;font-size:22px;line-height:1.3}
+@media(max-width:760px){.story{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="story">
+  <div class="wrap story">
+    <div>
+      <h2 style="margin-bottom:32px">Our story</h2>
+      <div class="founder">
+        <div class="fwrap"><figure class="fport"><img src="photos/founder-hat.webp" alt="Portrait of Bali Ram Lahkar" width="743" height="1049"></figure><p class="fcap">Bali Ram Lahkar, 1915–1983</p></div>
+        <h3>It began with a textile engineer with an entrepreneurial spirit</h3>
+      </div>
+      <p style="margin-top:18px">Bali Ram Lahkar graduated as a textile engineer and worked for the government during British rule. He later left government service, and in 1947 he started his own hosiery mill in Tezpur. When his health began to fail, the mill had to close while his children were still at school.</p>
+      <p>In June 1979 his son Hemanta Kumar Lahkar restarted the mill, while his brother Apurba Lahkar looked after the family’s cattle. Bali Ram Lahkar passed away in 1983.</p>
+    </div>
+    <ol class="time" id="timeline"></ol>
+  </div>
+</section>
+<div class="weave" aria-hidden="true"></div>
+<style>
+#spring-valley .sec-head{margin-bottom:12px}
+.vmap{position:relative;margin:96px 0 60px}
+.vmap .paint{position:relative;mix-blend-mode:multiply}
+.vmap .paint img{display:block;width:100%;height:auto;filter:saturate(.82) contrast(.96)}
+.vmap svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#decor{pointer-events:none}
+.pin{opacity:0;transform:scale(.2);transform-box:fill-box;transform-origin:center;transition:opacity .35s,transform .45s cubic-bezier(.3,1.6,.5,1)}
+.leader{fill:none;stroke:#2a2826;stroke-width:1.4;stroke-dasharray:1;stroke-dashoffset:1;opacity:.75;transition:stroke-dashoffset .7s ease .25s}
+.g.on .pin{opacity:1;transform:none}.g.on .leader{stroke-dashoffset:0}
+.lbl{position:absolute;transform:translateX(-50%);text-align:center;white-space:nowrap;opacity:0;transition:opacity .4s ease .8s,translate .4s ease .8s;pointer-events:none;color:inherit;text-decoration:none}
+.lbl.on{pointer-events:auto;cursor:pointer}.lbl.on:hover b{color:var(--red)}
+#pins .g{cursor:pointer}
+.lbl b{display:block;font-family:Fraunces,serif;font-size:17px;line-height:1.15}
+.lbl span{display:block;font-size:12.5px;color:var(--soft)}
+.lbl.up{bottom:calc(100% + 10px);translate:0 6px}.lbl.dn{top:calc(100% + 10px);translate:0 -6px}
+.lbl.on{opacity:1;translate:0 0}
+.vtools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.towns{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
+.towns a{font-weight:600;text-decoration:none;border-bottom:1px solid var(--line)}
+.towns a:hover{border-color:var(--red)}
+.towns span{color:var(--soft);font-size:13px;margin-left:4px}
+.replay{font:600 14px Figtree,sans-serif;background:none;border:0;color:var(--red);cursor:pointer;padding:10px 0}
+.vnote{font-size:13px;color:var(--soft);margin:6px 0 0}
+@media(max-width:600px){.vmap{margin:70px -8px 66px}.lbl b{font-size:12px}.lbl span{font-size:10.5px}.lbl.up{bottom:calc(100% + 4px)}.lbl.dn{top:calc(100% + 4px)}}
+@media (prefers-reduced-motion:reduce){.pin,.leader,.lbl{transition:none}}
+</style>
+<section class="band" id="spring-valley">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>How Spring Valley grew along the Brahmaputra</h2>
+      <p>From one bakery in Tezpur, Spring Valley has spread across the north bank and to Guwahati. Every full unit is a bakery, restaurant and dairy in one, with its own bakery and kitchen. Our retail outlets in Tezpur sell the same bakes, with tea and coffee made fresh.</p>
+    </div>
+    <div class="vmap" id="places">
+      <div class="paint">
+        <img src="logos/valley-map.webp?v=2" alt="Painted map of the Brahmaputra valley from Guwahati to Biswanath Chariali, with Spring Valley towns marked" width="1548" height="1016" loading="lazy">
+        
+      </div>
+      <svg viewBox="0 0 1548 1016" aria-hidden="true" id="pins"></svg>
+      <div id="labels"></div>
+    </div>
+  </div>
+</section>
+
+<div class="weave" aria-hidden="true"></div>
+<style>
+.favlinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.favlink{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 16px;align-content:start;padding:22px 22px 20px;border:1px solid #cfc3a8;border-radius:12px;background:rgba(214,202,178,.4);text-decoration:none;color:inherit;transition:border-color .15s,background .15s,transform .15s}
+.favlink:hover{border-color:var(--red);background:rgba(214,202,178,.65);transform:translateY(-2px)}
+.favlink:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.favlink svg{width:56px;height:56px;grid-row:span 3;opacity:.85;filter:saturate(.8)}
+.favlink h3{font-size:21px;color:var(--ink);align-self:end}
+.favlink p{margin:0;font-size:15px;color:var(--soft);line-height:1.5}
+.favlink span{font-size:14px;font-weight:600;color:var(--red);margin-top:6px}
+@media(max-width:900px){.favlinks{grid-template-columns:minmax(0,1fr)}}
+.ovenlink{color:var(--red);font-weight:600;text-decoration:none;white-space:nowrap}
+.ovenlink:hover{text-decoration:underline}
+@media(max-width:860px){.dishes{grid-template-columns:minmax(0,1fr)}.dish{grid-template-columns:64px minmax(0,1fr);grid-template-rows:auto;column-gap:18px}.dish svg{grid-row:span 4}}
+</style>
+<section class="band" id="favourites">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>What people come back for</h2>
+      <p>We bake small batches, often making the same item two or three times a day, so what reaches the counter is always fresh. <a class="ovenlink" href="oven.html">The story of our oven →</a></p>
+    </div>
+    <div class="favlinks">
+      <a class="favlink" href="offerings.html"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="40" rx="28" ry="14" fill="#efe7d6" stroke="#b9ac92" stroke-width="2"/><ellipse cx="25" cy="36" rx="14" ry="7" fill="#d9a85a"/><path d="M15 35c6-3 14-3 20 0M17 38c5-2 12-2 16 0" stroke="#a5741f" stroke-width="1.4" fill="none"/><circle cx="43" cy="37" r="6" fill="#c97a3a"/><circle cx="44" cy="45" r="4.5" fill="#f4f0e6" stroke="#b9ac92"/><path d="M36 46c4 3 10 3 14-1" stroke="#e4c164" stroke-width="4" fill="none" stroke-linecap="round"/></svg><h3>Unique offerings</h3><p>Mini meals, our vegetable puff pastry, cookies, biscuits and bread.</p><span>See more →</span></a>
+      <a class="favlink" href="live-pastry.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="42" rx="3" fill="#eef2f0" stroke="#9fb3b0" stroke-width="2" opacity=".9"/><rect x="18" y="34" width="28" height="14" rx="2" fill="#e2b764" stroke="#a5741f" stroke-width="1.6"/><path d="M18 36c3-3 5 0 7-2s5 1 7-1 4 1 7-1 5 1 7 0" stroke="#f8f4ea" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="32" cy="30" r="2.6" fill="#9f4527"/><path d="M42 16l6 10" stroke="#8c7a5a" stroke-width="3" stroke-linecap="round"/><path d="M48 26l-2 4" stroke="#f8f4ea" stroke-width="3" stroke-linecap="round"/></svg><h3>The live pastry counter</h3><p>Cakes creamed and pastries decorated in full view.</p><span>See more →</span></a>
+      <a class="favlink" href="fresh-tea.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 26h30v14c0 8-6 14-15 14s-15-6-15-14z" fill="#f4efe4" stroke="#8c7a5a" stroke-width="2"/><path d="M44 30h4c4 0 6 3 6 6s-2 6-6 6h-5" fill="none" stroke="#8c7a5a" stroke-width="2"/><path d="M16 30h26" stroke="#c49a45" stroke-width="4"/><path d="M22 20c-2-3 2-5 0-8M30 20c-2-3 2-5 0-8M38 20c-2-3 2-5 0-8" stroke="#b9ac92" stroke-width="2" fill="none" stroke-linecap="round"/></svg><h3>Freshly brewed tea</h3><p>Tea and coffee made fresh every day by our tea master.</p><span>See more →</span></a>
+    </div>
+  </div>
+</section>
+<div class="weave" aria-hidden="true" hidden></div>
+<style>
+.gives{margin:36px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:1000px}
+.gcat{border:1px solid var(--line);border-radius:12px;padding:22px 24px 10px;background:rgba(255,255,255,.28)}
+.gcat>h3{font:600 13px/1.2 Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:0 0 6px}
+.gcat ul{list-style:none;margin:0;padding:0}
+.gcat li{padding:14px 0;border-top:1px solid var(--line)}
+.gcat li:first-child{border-top:0}
+.gcat h4{font-family:Fraunces,serif;font-size:19px;font-weight:600;color:var(--ink);margin:0 0 4px}
+.gcat p{margin:0;font-size:15.5px;color:var(--soft)}
+.gcat .todo{white-space:nowrap}
+.gcat:last-child:nth-child(odd){grid-column:1/-1}.gcat:last-child:nth-child(odd) ul{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}.gcat:last-child:nth-child(odd) li{border-top:0}
+@media(max-width:820px){.gives{grid-template-columns:minmax(0,1fr);max-width:640px}.gcat:last-child:nth-child(odd) ul{display:block}.gcat:last-child:nth-child(odd) li+li{border-top:1px solid var(--line)}}
+</style>
+<section class="band" id="giving" hidden>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Beyond business, for the community</h2>
+      <div><p>Tezpur has been home to our family and our businesses for more than 75 years, and we have always felt part of its life beyond the shop counter. Here are some of the places and causes we have been glad to support.</p><p style="margin-top:12px">It starts with our own team: every one of our chefs, machine operators, electricians, welders, fitters and managers is from Assam, and half of the people who work with us are women.</p></div>
+    </div>
+    <div class="gives">
+      <section class="gcat"><h3>Places of prayer</h3><ul>
+        <li><h4>Gateway of the Kamrupia Namghar</h4><p>We donated the toran, the entrance gateway, of the Kamrupia Namghar in Tezpur’s main market.</p></li>
+        <li><h4>Radha Krishna Namghar, Tiger Hills</h4><p>We built the Radha Krishna Namghar at Tiger Hills in full, in <span class="todo">[year]</span>.</p></li>
+      </ul></section>
+      <section class="gcat"><h3>Culture and learning</h3><ul>
+        <li><h4>Baliram Lahkar Sabha Ghar</h4><p>In 2014, on the Asomiya Club premises, we built a 2,400 sq ft air-conditioned hall with a pantry, store and toilet. We oversaw the construction ourselves from start to finish, then handed the hall over to the club in its entirety. It hosts the cine club’s film screenings and community meetings, and was later fitted out for art exhibitions as well.</p></li>
+        <li><h4>Support every year</h4><p>We give annual and regular support to local activities such as bodybuilding, abritti (poetry recitation) and career counselling.</p></li>
+        <li><h4>A visitor’s guide to Tezpur</h4><p>We sponsored a small booklet on the places worth seeing in and around Tezpur. It is still being reprinted today.</p></li>
+      </ul></section>
+      <section class="gcat"><h3>Sport and fitness</h3><ul>
+        <li><h4>Chitralekha Volleyball Association</h4><p>We fitted out a complete gym for the association at Da Parbatia.</p></li>
+        <li><h4>Lokapriya Gopinath Bordoloi Girls’ College</h4><p>We set up a gym for the students of the girls’ college in Tezpur.</p></li>
+      </ul></section>
+      <section class="gcat"><h3>Green spaces</h3><ul>
+        <li><h4>Padum Pukhuri park</h4><p>We renovated the south side of the park, added outdoor gym equipment and new planting, and look after its upkeep every year.</p></li>
+        <li><h4>Gardens at cremation grounds</h4><p>We look after the gardens at two cremation grounds in Tezpur, so they are gentler places for families to say goodbye.</p></li>
+      </ul></section>
+      <section class="gcat"><h3>Income that lasts</h3><ul>
+        <li><h4>A room at the Sahitya Sabha</h4><p>Rather than a one-time donation, in <span class="todo">[year]</span> we funded a 150 sq ft room at the Sahitya Sabha that is let out for commercial use. Its monthly rent gives the Sabha a steady income to run its own activities.</p></li>
+        <li><h4>A room for the Red Cross</h4><p>In <span class="todo">[year]</span> we built a 170 sq ft room for the Red Cross. It is now rented to an ATM, and the monthly rent keeps funding their work year after year.</p></li>
+      </ul></section>
+    </div>
+  </div>
+</section>
+<div class="weave" aria-hidden="true"></div>
+<style>
+.brands{list-style:none;margin:36px 0 0;padding:0;max-width:980px}
+.brands li{border-top:1px solid var(--line)}
+.brow{display:grid;grid-template-columns:220px minmax(0,1fr);gap:20px 48px;align-items:center;padding:22px 12px;text-decoration:none;color:inherit;border-radius:10px;transition:background .15s}
+.brow:hover{background:rgba(214,202,178,.35)}.brow:hover h3{color:var(--red)}.brow:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.brands li:last-child{border-bottom:1px solid var(--line)}
+.brands .lg{display:flex;align-items:center;justify-content:center;height:96px}
+.brands img{max-height:88px;max-width:200px;width:auto;height:auto;mix-blend-mode:multiply;filter:saturate(.85) contrast(.97)}
+.brands img.br{max-height:84px;filter:saturate(.82) brightness(.97) contrast(.95) drop-shadow(0 3px 4px rgba(42,40,38,.22))}
+.brands img.wide{max-height:52px}
+.brands img.sv{max-width:160px}
+.brands h3{font-size:20px;color:var(--ink);margin-bottom:4px}
+.brands .co{font-size:13.5px;color:var(--soft);margin:0 0 4px;letter-spacing:.01em}
+.brands p{margin:0;font-size:16px;color:var(--soft);max-width:58ch}
+@media(max-width:600px){.brow{grid-template-columns:112px minmax(0,1fr);gap:14px 16px;padding:18px 4px}.brands .lg{height:72px}.brands img{max-height:64px;max-width:112px}.brands img.br{max-height:60px}.brands img.wide{max-height:34px}.brands img.sv{max-width:92px}.brands h3{font-size:18px}.brands p{font-size:15px}}
+</style>
+<section class="band" id="brands">
+  <div class="wrap">
+    <h2>Our brands</h2>
+    <ul class="brands">
+      <li><a class="brow" href="#b-flour-mill" data-card="b-flour-mill"><div class="lg"><img class="br" src="logos/baliram-mark.webp" alt="" width="244" height="305"></div><div><h3>Lahkar Udyog Pvt. Ltd.</h3><p>A roller flour mill, supplying atta, maida and suji to the wholesale market in and around Tezpur.</p></div></a></li>
+      <li><a class="brow" href="#b-spring-valley" data-card="b-spring-valley"><div class="lg"><img class="sv" src="logos/spring-valley.webp" alt="" width="518" height="244"></div><div><h3>Spring Valley</h3><p>At heart a tea stall, and also a live bakery, restaurant and sweet shop, serving Indian sweets, mini meals and more.</p></div></a></li>
+      <li><a class="brow" href="#r-top-bakery" data-card="r-top-bakery"><div class="lg"><img src="logos/top-bakery.webp" alt="" width="621" height="604"></div><div><h3>Top Bakery</h3><p>A wholesale bread and cake bakery serving Guwahati and its surrounding markets.</p></div></a></li>
+      <li><a class="brow" href="#r-veggie-foods" data-card="r-veggie-foods"><div class="lg"><img src="logos/veggie-foods.webp" alt="" width="600" height="166"></div><div><h3>Veggie Foods</h3><p>A pure vegetarian South Indian restaurant in the heart of Tezpur's main market.</p></div></a></li>
+      <li><a class="brow" href="#r-burgerzilla" data-card="r-burgerzilla"><div class="lg"><img class="wide" src="logos/burgerzilla.webp" alt="" width="900" height="213"></div><div><h3>BurgerZilla</h3><p>A burger joint serving everything from small to mega burgers, found at several Spring Valley outlets.</p></div></a></li>
+    </ul>
+  </div>
+</section>
+<div class="weave" aria-hidden="true"></div>
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px 64px}
+.addr{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-top:20px}
+.addr h3{font-size:20px;margin-bottom:6px}
+.addr p{margin:0;color:var(--soft)}.addr a{color:var(--red);text-decoration:none;font-weight:600}.addr a:hover{text-decoration:underline}
+form{display:grid;gap:14px;background:rgba(255,255,255,.4);border:2px solid var(--line);border-radius:14px;padding:24px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:16px/1.4 Figtree,sans-serif;padding:12px 14px;border-radius:8px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);min-height:46px}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--gold);outline-offset:1px;border-color:var(--slate)}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.sent{display:none;padding:14px 16px;border-radius:8px;background:var(--panel);border-left:5px solid var(--slate)}
+.draft{font-size:13px;color:var(--soft);margin-top:14px}
+@media(max-width:760px){.contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Talk to the family</h2>
+      <p style="margin-top:26px;color:var(--soft)">For business enquiries, supply, catering or bulk bakery orders, write to us and the right person in the family will reply.</p>
+      <div class="addr">
+        <h3>Lahkar Group of Enterprises</h3>
+        <p>N C Road, Mahabhairab<br>Tezpur, Assam 784001</p>
+        <p style="margin-top:12px">Phone: <a href="tel:+913712220643">03712 220643</a></p>
+        <p>Email: <a href="mailto:customercare@lahkar.com">customercare@lahkar.com</a></p>
+      </div>
+    </div>
+    <form id="enq" novalidate>
+      <div class="row2">
+        <label for="f-name">Name<input id="f-name" name="name" required autocomplete="name"></label>
+        <label for="f-phone">Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+      </div>
+      <label for="f-email">Email<input id="f-email" name="email" type="email" required autocomplete="email"></label>
+      <label for="f-topic">About<select id="f-topic" name="topic"><option>General enquiry</option><option>Spring Valley: orders and catering</option><option>Bakery and flour</option><option>Fruit ripening</option><option>Fuel station</option></select></label>
+      <label for="f-msg">Message<textarea id="f-msg" name="message" rows="4" required></textarea></label>
+      <div><button class="btn solid" type="submit">Write to us</button></div>
+      <p class="sent" id="sent" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:#ddd5c5 var(--paper);background-blend-mode:multiply;color:var(--ink);padding:36px max(5vw,16px) 28px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;align-items:flex-end}
+footer b{font-family:Fraunces,serif;font-size:22px;display:block}
+footer p{margin:4px 0 0;font-size:14px;opacity:.8}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px}
+footer nav a{text-decoration:none;padding:6px 0}
+</style>
+<div class="weave" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <div><b>Lahkar Group of Enterprises</b><p id="footTowns">Tezpur, Assam</p><p id="copy">© Lahkar Group of Enterprises</p></div>
+    <nav aria-label="Footer"><a href="#businesses">Businesses</a><a href="#spring-valley">Spring Valley</a><a href="#find" data-card="find">All Spring Valleys</a><a href="#contact">Contact</a></nav>
+  </div>
+</footer>
+
+<script>
+{
+const U=window.SV_UNITS||[];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const unitName=u=>u.area?u.area:u.town;
+
+const ic=window.LAHKAR_ICONS||{};
+const full=U.filter(u=>u.kind==='full').length, retail=U.length-full;
+const BZ=window.LAHKAR_BUSINESSES||[];
+const short={'spring-valley':'Bakery, restaurant and dairy under one roof. Each of our '+full+' full units bakes and cooks on site.',
+ dairy:'Fresh milk products made for and sold at our Spring Valley counters.',
+ retail:retail+' outlets in Tezpur with our bakes, and tea and coffee made fresh.',
+ 'flour-mill':'Flour milled in Assam for our own bakeries and for trade.',
+ 'fruit-ripening':"Top Fruits: carbide-free ripening of Malbhog bananas, Assam's much-loved local variety.",
+ 'fuel-station':'Dealership of Indian Oil Corporation (Assam Oil Division).',
+ 'tea-garden':'Premium hand-rolled green tea from our small garden in Tezpur.',
+ 'speciality-restaurants':'Assamese thalis at Bhojonalay, pure veg South Indian at Veggie Foods, and BurgerZilla burgers.'};
+document.getElementById('bizGrid').innerHTML=BZ.map(b=>`<a class="bcard" href="#b-${esc(b.id)}" data-card="b-${esc(b.id)}"><svg viewBox="0 0 56 56" aria-hidden="true">${ic[b.icon]||''}</svg><h3>${esc(b.name)}</h3><p>${esc(short[b.id]||b.text)}</p></a>`).join('');
+
+const towns=[...new Set(U.map(u=>u.town))];
+document.getElementById('figUnits').textContent=U.length;
+{const BB=window.LAHKAR_BUSINESSES||[],PP=window.LAHKAR_PLACES||[];const n=BB.filter(b=>b.id!=='retail'&&b.id!=='speciality-restaurants').length+PP.length;const fb=document.getElementById('figBiz');if(fb&&n)fb.textContent=n;}
+document.getElementById('figTowns').textContent=towns.length;
+document.getElementById('footTowns').textContent=towns.join(' · ')+', Assam';
+
+
+const H=window.LAHKAR_HISTORY||[];
+const dated=H.filter(h=>h.year&&h.main),undated=[];
+const li=h=>`<li${h.status==='past'?' class="past"':''}><b>${esc(h.year||'')}</b><div><h3>${h.card?`<a class="tl" href="#${esc(h.card)}" data-card="${esc(h.card)}">${esc(h.title)}</a>`:esc(h.title)}</h3>${h.text?`<p>${esc(h.text)}</p>`:''}</div></li>`;
+document.getElementById('timeline').innerHTML=dated.map(li).join('')+
+ (undated.length&&/[?&]draft/.test(location.search)?`<li class="later"><b>Later</b><div><h3>Years to add</h3><ul class="undated">${undated.map(h=>`<li${h.status==='past'?' class="past"':''}>${esc(h.title)}${h.status==='past'?' <span>(closed)</span>':''}</li>`).join('')}</ul></div></li>`:'');
+
+/* valley map: positions on the painted map (1870 x 841). Relative order and banks follow the real geography, not to scale.
+   up/down = whether the label sits above or below the map; lx = label position along the width */
+const MAP={
+ 'Tezpur':{x:812,y:492,lx:815,side:'dn',note:'Where it began'},
+ 'Rangapara':{x:615,y:419,lx:560,side:'up'},
+ 'Balipara':{x:756,y:397,lx:800,side:'up'},
+ 'Jamuguri':{x:1003,y:453,lx:1040,side:'dn'},
+ 'Biswanath Chariali':{x:1255,y:427,lx:1255,side:'up'},
+ 'Guwahati':{x:164,y:669,lx:250,side:'dn',note:'Also home to Top Bakery'}
+};
+const SVGNS='http://www.w3.org/2000/svg';
+const grp=towns.map(t=>({t,us:U.filter(u=>u.town===t),p:MAP[t]})).filter(g=>g.p);
+const yr=g=>Math.min(...g.us.map(u=>parseInt(u.year)||9999));
+if(grp.every(g=>yr(g)<9999))grp.sort((a,b)=>yr(a)-yr(b));
+else grp.sort((a,b)=>(a.t==='Tezpur'?-1:b.t==='Tezpur'?1:0));
+const pins=document.getElementById('pins'),labels=document.getElementById('labels');
+const tezDots=[[-15,-4],[8,-15],[16,5],[-1,11]];
+pins.innerHTML=grp.map((g,i)=>{
+  const p=g.p,edge=p.side==='up'?0:1016;
+  const dots=g.t==='Tezpur'?tezDots.map(([dx,dy])=>`<circle class="pin" cx="${p.x+dx}" cy="${p.y+dy}" r="8" fill="#9f4527" stroke="#f3eee2" stroke-width="3.5"/>`).join('')
+    :`<circle class="pin" cx="${p.x}" cy="${p.y}" r="12" fill="#9f4527" stroke="#f3eee2" stroke-width="4.5"/>`;
+  const sy=p.side==='up'?p.y-16:p.y+16, my=(sy+edge)/2;
+  const tg=g.us.length===1?'sv-'+g.us[0].id:'find';
+  return `<g class="g" data-i="${i}" data-card="${tg}" data-town="${esc(g.t)}"><path class="leader" pathLength="1" vector-effect="non-scaling-stroke" d="M${p.x} ${sy} C${p.x} ${my} ${p.lx} ${my} ${p.lx} ${edge}"/>${dots}</g>`;
+}).join('');
+labels.innerHTML=grp.map((g,i)=>{
+  const p=g.p,yrs=g.us.map(u=>u.year).filter(Boolean).sort()[0];
+  const sub='';
+  const tgt=g.us.length===1?'sv-'+g.us[0].id:'find';
+  return `<a class="lbl ${p.side}" href="#${tgt}" data-card="${tgt}" data-town="${esc(g.t)}" data-i="${i}" style="left:${(p.lx/1548*100).toFixed(2)}%"><b>${esc(g.t)}</b>${sub?`<span>${esc(sub)}</span>`:''}</a>`;
+}).join('');
+
+/* list under the map */
+const vn=document.getElementById('vnote');if(vn&&U.some(u=>!u.year))vn.textContent='Draft: towns appear in a provisional order until opening years are added.';
+/* animation */
+const gs=[...pins.querySelectorAll('.g')],ls=[...labels.querySelectorAll('.lbl')];
+let timers=[];
+const play=()=>{timers.forEach(clearTimeout);timers=[];gs.forEach(g=>g.classList.remove('on'));ls.forEach(l=>l.classList.remove('on'));
+  const reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  gs.forEach((g,i)=>{const f=()=>{g.classList.add('on');ls[i].classList.add('on')};if(reduce)f();else timers.push(setTimeout(f,300+i*1100))});};
+const mapObs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){play();mapObs.disconnect()}})},{threshold:.35});
+mapObs.observe(document.getElementById('places'));
+
+
+
+const tabsNav=document.querySelector('.tabs'),tabs=[...document.querySelectorAll('.tab')];
+const secMap={businesses:'businesses',story:'story','spring-valley':'spring-valley',contact:'contact'};
+const setTab=id=>{tabs.forEach(t=>{if(t.dataset.s===id){t.setAttribute('aria-current','true');0}else t.removeAttribute('aria-current')})};
+const tabObs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)setTab(secMap[e.target.id])})},{rootMargin:'-45% 0px -50% 0px'});
+Object.keys(secMap).forEach(id=>{const el=document.getElementById(id);if(el)tabObs.observe(el)});
+document.getElementById('copy').textContent='© '+new Date().getFullYear()+' Lahkar Group of Enterprises';
+
+const f=document.getElementById('enq'),out=document.getElementById('sent');
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  if(!f.checkValidity()){f.reportValidity();return}
+  const v=id=>document.getElementById(id).value.trim();
+  const body=`${v('f-msg')}\n\n${v('f-name')}\n${v('f-email')}${v('f-phone')?'\n'+v('f-phone'):''}`;
+  location.href='mailto:customercare@lahkar.com?subject='+encodeURIComponent(v('f-topic')+' – website enquiry')+'&body='+encodeURIComponent(body);
+  out.textContent='Your email app should open with your message ready to send. If it doesn’t, write to us at customercare@lahkar.com.';
+  out.style.display='block';
+});
+}
+</script>
+<script src="cards.js"></script>
+</body>
+</html>

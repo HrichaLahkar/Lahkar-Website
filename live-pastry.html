@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="logos/baliram-mark.webp" type="image/webp">
+<title>The live pastry counter · Spring Valley</title>
+<meta name="description" content="At every Spring Valley, chefs cream the cakes and decorate the pastries in a glass cabinet, in full view.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  everyday directory page of the same gamosa site
+   IDEA   a shelf of shop cards, one per Spring Valley building, photo on top
+   PICTURE the cards themselves: each building's photo, or a drawn shopfront until the photo arrives
+   COLOUR warm paper #ebe5d8 and stone grey lead; one vermilion #9f4527 for every red; Bali Ram blue and ochre as small highlights
+   TYPE   Fraunces 700 + Figtree
+   LAYOUT modest title and filters, then a 3/2/1-column grid of cards */
+:root{color-scheme:light;--paper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='t' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.045' numOctaves='5' seed='3' stitchTiles='stitch'/%3E%3CfeDiffuseLighting lighting-color='%23fff' surfaceScale='1.6'%3E%3CfeDistantLight azimuth='45' elevation='58'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Cfilter id='m' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.007' numOctaves='3' seed='8' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .78  0 0 0 0 .72  0 0 0 0 .6  0 0 0 .7 -.1'/%3E%3C/filter%3E%3Crect width='480' height='480' fill='%23fff'/%3E%3Crect width='480' height='480' filter='url(%23t)' opacity='.6'/%3E%3Crect width='480' height='480' filter='url(%23m)'/%3E%3C/svg%3E");--bg:#ebe5d8;--ink:#2a2826;--soft:#57524b;--red:#9f4527;--slate:light-dark(#3a3f44,#d9dbdd);--blue:light-dark(#4a8fc0,#7db6de);--gold:#c49a45;--panel:#e3dccd;--line:#cfc6b4;--card:light-dark(#ffffff,#232527);--sky1:light-dark(#f2eee6,#22262b);--sky2:light-dark(#dde6ec,#2c3540);--hill1:light-dark(#cdd1d3,#3a4047);--hill2:light-dark(#b2b8bc,#30363c);--river:light-dark(#a9cbe2,#3d5a70);--tea1:light-dark(#b9ae99,#3b3832);--tea2:light-dark(#cfc5b1,#48443b);--sun:light-dark(#e2b75a,#e9e6df)}
+:root[data-theme]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg) var(--paper);background-blend-mode:multiply;color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.weave{height:33px;margin-block:4px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1600' height='33' viewBox='0 0 1600 33'%3E%3Cfilter id='w' x='-1%25' y='-60%25' width='102%25' height='220%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008 .12' numOctaves='3' seed='4' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='3.4' xChannelSelector='R' yChannelSelector='G' result='d1'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.12 .6' numOctaves='2' seed='2' result='f'/%3E%3CfeDisplacementMap in='d1' in2='f' scale='1.4' xChannelSelector='R' yChannelSelector='G' result='d'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .05' numOctaves='3' seed='11' result='t'/%3E%3CfeColorMatrix in='t' values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.4 .2' result='ta'/%3E%3CfeComposite in='d' in2='ta' operator='in'/%3E%3C/filter%3E%3Cg fill='none' stroke='%239f4527' stroke-linecap='round' filter='url(%23w)'%3E%3Cpath d='M-20 6.4 Q89 6.6 178 6.1 Q316 5.6 455 7.2 Q590 6.0 724 6.2 Q848 5.5 971 6.2 Q1095 5.5 1219 7.1 Q1318 7.4 1416 7.2 Q1494 7.3 1571 6.8 Q1669 5.5 1767 7.7' stroke-width='6.5' opacity='1.0'/%3E%3Cpath d='M-20 13.8 Q88 14.6 176 14.6 Q318 15.6 459 13.8 Q603 14.7 747 13.9 Q829 14.7 911 13.6 Q988 14.9 1066 14.5 Q1204 14.3 1342 14.1 Q1486 15.9 1631 14.2' stroke-width='1.2' opacity='0.85'/%3E%3Cpath d='M-20 17.6 Q93 19.2 186 18.0 Q330 17.8 473 18.5 Q586 19.3 700 18.1 Q779 17.2 858 18.3 Q972 17.3 1085 18.5 Q1160 20.1 1235 17.6 Q1376 18.7 1517 19.3 Q1627 18.0 1737 18.2' stroke-width='1.2' opacity='0.85'/%3E%3Cpath d='M-20 26.0 Q128 24.5 256 25.2 Q360 25.9 465 26.3 Q542 26.8 620 25.6 Q764 27.7 907 26.7 Q1013 26.7 1119 26.8 Q1233 24.4 1347 25.9 Q1438 26.4 1530 26.0 Q1628 26.9 1725 25.2' stroke-width='6.5' opacity='1.0'/%3E%3C/g%3E%3C/svg%3E") repeat-x left center/auto 33px}
+.weave:nth-of-type(2n){background-position:-520px center}.weave:nth-of-type(3n){background-position:-1040px center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+
+</head>
+<body>
+
+<style>
+.mast{display:flex;justify-content:center;padding:28px max(5vw,16px) 8px;max-width:1240px;margin:0 auto;text-align:center}
+.mark{display:flex;flex-direction:column;align-items:center;gap:14px;text-decoration:none}
+.mk{width:auto;height:76px;display:block;filter:saturate(.82) brightness(.97) contrast(.95) drop-shadow(0 3px 4px rgba(42,40,38,.22));mix-blend-mode:multiply;flex:none}
+.nm{display:grid;gap:6px;justify-items:center}
+.name{font-family:Fraunces,serif;font-weight:700;font-size:clamp(24px,3vw,34px);line-height:1.05;letter-spacing:-.02em}
+.tag{font-family:Figtree,system-ui,sans-serif;font-weight:400;font-size:clamp(14px,1.3vw,16px);line-height:1.35;color:var(--soft);letter-spacing:.02em}
+.tabs{position:sticky;top:0;z-index:10;background:var(--bg) var(--paper);background-blend-mode:multiply;border-bottom:1px solid var(--line)}
+.tabrow{display:flex;justify-content:space-between;gap:0 30px;padding:0 max(5vw,16px);max-width:1240px;margin:0 auto;overflow-x:auto;scrollbar-width:none}
+.tabrow::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;text-align:center;padding:13px 0 11px;text-decoration:none;font-weight:500;font-size:15px;color:var(--soft);border-bottom:2px solid transparent}
+.tab:hover{color:var(--ink)}.tab:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tab[aria-current]{color:var(--ink);border-color:var(--red)}
+@media(max-width:600px){.mast{padding-top:18px}.mk{height:60px}.tabrow{gap:0 22px;justify-content:flex-start}.tab{font-size:14px}}
+</style>
+<header class="mast">
+  <a class="mark" href="index.html"><img class="mk" src="logos/baliram-mark.webp" alt="Bali Ram" width="244" height="305"><span class="nm"><span class="name">Lahkar Group of Enterprises</span><span class="tag">A family business from Tezpur, serving Assam since 1947</span></span></a>
+</header>
+<nav class="tabs" aria-label="Main"><div class="tabrow"><a class="tab" href="index.html#businesses" data-s="businesses">Businesses</a><a class="tab" href="index.html#story" data-s="story">Our story</a><a class="tab" href="index.html#spring-valley" data-s="spring-valley">Spring Valley</a><a class="tab" href="index.html#places" data-s="places">Find us</a><a class="tab" href="index.html#contact" data-s="contact">Contact</a></div></nav>
+
+<style>
+.pnav{display:flex;gap:8px;padding-top:22px}
+.pnav a,.pnav button{font:600 14px Figtree,sans-serif;color:var(--red);background:rgba(244,239,228,.6);border:1px solid var(--line);border-radius:999px;padding:7px 15px;cursor:pointer;text-decoration:none}
+.pnav a:hover,.pnav button:hover{border-color:var(--red)}
+.pnav a:focus-visible,.pnav button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.intro{padding-block:clamp(22px,4vw,44px) 28px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px 48px;align-items:end}
+.intro h1{font-size:clamp(34px,5vw,52px);color:var(--red)}
+.intro p{color:var(--soft);margin:0;max-width:60ch;font-size:17px}
+.items{list-style:none;margin:0 0 clamp(40px,6vw,72px);padding:0;display:grid;gap:22px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 40px;align-items:center;padding:22px 0;border-top:1px solid var(--line)}
+.item:last-child{border-bottom:1px solid var(--line)}
+.item figure{margin:0;padding:7px;background:#f8f4ea;box-shadow:0 3px 10px rgba(42,40,38,.2)}
+.item figure img{display:block;width:100%;height:auto}
+.ph{display:grid;place-items:center;gap:8px;aspect-ratio:4/3;border:1px dashed var(--line);border-radius:10px;color:var(--soft);font-size:14px;text-align:center}
+.ph svg{width:72px;height:72px;opacity:.8;filter:saturate(.8)}
+.item h2{font-size:clamp(24px,2.6vw,30px);color:var(--ink);margin-bottom:10px}
+.item p{margin:0 0 10px;color:var(--soft);font-size:16.5px;max-width:58ch}
+.item .note{font-size:14px;font-weight:600;color:var(--red)}
+.more{display:inline-block;margin-top:6px;color:var(--red);font-weight:600;text-decoration:none}.more:hover{text-decoration:underline}
+@media(max-width:760px){.intro{grid-template-columns:minmax(0,1fr)}.item{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="wrap">
+  <div class="pnav"><button type="button" data-back>← Back</button><a href="index.html">Home</a></div>
+  <div class="intro"><h1>The live pastry counter</h1><p>Every Spring Valley has a glass cabinet where our chefs cream the cakes and decorate the pastries in full view.</p></div>
+  <ul class="items">
+    <li class="item"><div><div class="ph"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="42" rx="3" fill="#eef2f0" stroke="#9fb3b0" stroke-width="2" opacity=".9"/><rect x="18" y="34" width="28" height="14" rx="2" fill="#e2b764" stroke="#a5741f" stroke-width="1.6"/><path d="M18 36c3-3 5 0 7-2s5 1 7-1 4 1 7-1 5 1 7 0" stroke="#f8f4ea" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="32" cy="30" r="2.6" fill="#9f4527"/><path d="M42 16l6 10" stroke="#8c7a5a" stroke-width="3" stroke-linecap="round"/><path d="M48 26l-2 4" stroke="#f8f4ea" stroke-width="3" stroke-linecap="round"/></svg><span>Photos to come</span></div></div><div><h2>A window into the bakery</h2><p>Customers can watch each cake being creamed and each pastry being finished. It has become a favourite viewing window for children.</p><a class="more" href="oven.html">The story of our oven →</a></div></li>
+  </ul>
+</main>
+<div class="weave" aria-hidden="true"></div>
+<style>
+footer{background:#ddd5c5 var(--paper);background-blend-mode:multiply;color:var(--ink);padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:14px}
+footer a{text-decoration:none}
+</style>
+<footer><div class="wrap"><span id="copy">© Lahkar Group of Enterprises</span><a href="index.html#contact">Contact the group</a></div></footer>
+
+<script>
+{document.getElementById('copy').textContent='© '+new Date().getFullYear()+' Lahkar Group of Enterprises';}
+</script>
+<script>
+document.querySelector('[data-back]').addEventListener('click',()=>{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1)history.back();else location.href='index.html#favourites'});
+</script>
+</body>
+</html>
