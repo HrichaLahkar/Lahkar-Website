@@ -32,10 +32,10 @@ a{color:inherit}
 .todo{color:var(--soft);font-style:italic}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
-<script src="units.js"></script>
-<script src="history.js"></script>
-<script src="icons.js"></script>
-<script src="businesses.js"></script>
+<script src="units.js?v=20261214q"></script>
+<script src="history.js?v=20261214q"></script>
+<script src="icons.js?v=20261214q"></script>
+<script src="businesses.js?v=20261214q"></script>
 </head>
 <body>
 
@@ -222,6 +222,8 @@ a{color:inherit}
 .favlink:hover{border-color:var(--red);background:rgba(214,202,178,.65);transform:translateY(-2px)}
 .favlink:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .favlink svg{width:56px;height:56px;grid-row:span 3;opacity:.85;filter:saturate(.8)}
+.favlink.withimg{grid-template-columns:1fr}
+.favimg{width:190px;height:190px;max-width:100%;border-radius:12px;object-fit:cover;box-shadow:0 3px 10px rgba(42,40,38,.22);margin-bottom:12px}
 .favlink h3{font-size:21px;color:var(--ink);align-self:end}
 .favlink p{margin:0;font-size:15px;color:var(--soft);line-height:1.5}
 .favlink span{font-size:14px;font-weight:600;color:var(--red);margin-top:6px}
@@ -237,9 +239,9 @@ a{color:inherit}
       <p>We bake small batches, often making the same item two or three times a day, so what reaches the counter is always fresh. <a class="ovenlink" href="oven.html">The story of our oven →</a></p>
     </div>
     <div class="favlinks">
-      <a class="favlink" href="offerings.html"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="40" rx="28" ry="14" fill="#efe7d6" stroke="#b9ac92" stroke-width="2"/><ellipse cx="25" cy="36" rx="14" ry="7" fill="#d9a85a"/><path d="M15 35c6-3 14-3 20 0M17 38c5-2 12-2 16 0" stroke="#a5741f" stroke-width="1.4" fill="none"/><circle cx="43" cy="37" r="6" fill="#c97a3a"/><circle cx="44" cy="45" r="4.5" fill="#f4f0e6" stroke="#b9ac92"/><path d="M36 46c4 3 10 3 14-1" stroke="#e4c164" stroke-width="4" fill="none" stroke-linecap="round"/></svg><h3>Unique offerings</h3><p>Mini meals, our vegetable puff pastry, cookies, biscuits and bread.</p><span>See more →</span></a>
-      <a class="favlink" href="live-pastry.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="42" rx="3" fill="#eef2f0" stroke="#9fb3b0" stroke-width="2" opacity=".9"/><rect x="18" y="34" width="28" height="14" rx="2" fill="#e2b764" stroke="#a5741f" stroke-width="1.6"/><path d="M18 36c3-3 5 0 7-2s5 1 7-1 4 1 7-1 5 1 7 0" stroke="#f8f4ea" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="32" cy="30" r="2.6" fill="#9f4527"/><path d="M42 16l6 10" stroke="#8c7a5a" stroke-width="3" stroke-linecap="round"/><path d="M48 26l-2 4" stroke="#f8f4ea" stroke-width="3" stroke-linecap="round"/></svg><h3>The live pastry counter</h3><p>Cakes creamed and pastries decorated in full view.</p><span>See more →</span></a>
-      <a class="favlink" href="fresh-tea.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 26h30v14c0 8-6 14-15 14s-15-6-15-14z" fill="#f4efe4" stroke="#8c7a5a" stroke-width="2"/><path d="M44 30h4c4 0 6 3 6 6s-2 6-6 6h-5" fill="none" stroke="#8c7a5a" stroke-width="2"/><path d="M16 30h26" stroke="#c49a45" stroke-width="4"/><path d="M22 20c-2-3 2-5 0-8M30 20c-2-3 2-5 0-8M38 20c-2-3 2-5 0-8" stroke="#b9ac92" stroke-width="2" fill="none" stroke-linecap="round"/></svg><h3>Freshly brewed tea</h3><p>Tea and coffee made fresh every day by our tea master.</p><span>See more →</span></a>
+      <a class="favlink withimg" href="offerings.html"><img class="favimg" src="photos/offerings-icon-2.webp" alt="" width="190" height="190"><h3>Unique offerings</h3><p>Mini meals, our vegetable puff pastry, cookies, biscuits and bread.</p><span>See more →</span></a>
+      <a class="favlink withimg" href="live-pastry.html"><img class="favimg" src="photos/live-pastry-icon-2.webp" alt="" width="190" height="190"><h3>The live pastry counter</h3><p>Cakes creamed and pastries decorated in full view.</p><span>See more →</span></a>
+      <a class="favlink withimg" href="fresh-tea.html"><img class="favimg" src="photos/fresh-tea-icon.webp" alt="" width="190" height="190"><h3>Freshly brewed tea</h3><p>Tea and coffee made fresh every day by our tea master.</p><span>See more →</span></a>
     </div>
   </div>
 </section>
@@ -390,7 +392,7 @@ const short={'spring-valley':'Bakery, restaurant and dairy under one roof. Each 
  'fruit-ripening':"Top Fruits: carbide-free ripening of Malbhog bananas, Assam's much-loved local variety.",
  'fuel-station':'Dealership of Indian Oil Corporation (Assam Oil Division).',
  'tea-garden':'Premium hand-rolled green tea from our small garden in Tezpur.',
- 'speciality-restaurants':'Assamese thalis at Bhojonalay, pure veg South Indian at Veggie Foods, and BurgerZilla burgers.'};
+ 'speciality-restaurants':'Pure veg South Indian at Veggie Foods, BurgerZilla burgers, Assamese thalis at Bhojonalay, and chaat and momos at Chaat House.'};
 document.getElementById('bizGrid').innerHTML=BZ.map(b=>`<a class="bcard" href="#b-${esc(b.id)}" data-card="b-${esc(b.id)}"><svg viewBox="0 0 56 56" aria-hidden="true">${ic[b.icon]||''}</svg><h3>${esc(b.name)}</h3><p>${esc(short[b.id]||b.text)}</p></a>`).join('');
 
 const towns=[...new Set(U.map(u=>u.town))];
@@ -470,6 +472,6 @@ f.addEventListener('submit',e=>{
 });
 }
 </script>
-<script src="cards.js"></script>
+<script src="cards.js?v=20261214q"></script>
 </body>
 </html>

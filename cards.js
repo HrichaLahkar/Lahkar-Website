@@ -21,6 +21,25 @@ const css=`
 .ol-grid figure{margin:0 0 8px;padding:6px;background:#f8f4ea;box-shadow:0 3px 10px rgba(42,40,38,.18);aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden;transition:transform .18s ease,box-shadow .18s ease}
 .ol-grid img,.ol-grid svg{width:100%;height:100%;display:block;object-fit:contain}.ol-grid img{object-fit:cover}
 .ol-grid b{font:600 15px Figtree,sans-serif}
+.mc-menu{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:6px 0 14px}
+.mc-menubtn{display:inline-flex;align-items:center;gap:10px;font:600 15px Figtree,sans-serif;color:var(--red);background:rgba(244,239,228,.7);border:1.5px solid var(--red);border-radius:999px;padding:9px 22px;cursor:pointer;text-decoration:none;transition:background .15s,transform .15s}
+.mc-menubtn img{width:34px;height:52px;object-fit:cover;object-position:top;border-radius:4px;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.mc-menubtn:hover{background:rgba(159,69,39,.08);transform:translateY(-1px)}
+.mc-menubtn.off{border-color:#cfc3a8;color:#9a8f7c;cursor:default;background:transparent;border-radius:999px;padding:9px 20px}
+.mc-menu small{font-size:13px;color:#8a7f6c}
+.zoom.menuz{display:block;cursor:default;overflow-y:auto;padding:56px 16px 32px;text-align:center}
+.mz-t{font:600 20px Fraunces,serif;color:#f4efe4;margin:0 0 16px}
+.mz-tabs{display:inline-flex;gap:6px;margin:0 0 18px;background:rgba(244,239,228,.15);padding:4px;border-radius:999px}
+.mz-tab{font:600 15px Figtree,sans-serif;color:#f4efe4;background:transparent;border:0;border-radius:999px;padding:7px 18px;cursor:pointer}
+.mz-tab.on{background:#f4efe4;color:#9f4527}
+.mc-langs{display:block;font-weight:500;font-size:12px;color:#8a7f6c;margin-top:2px}
+.mc-menubtn{flex-wrap:wrap}
+.mc-xbtn{font:600 12px Figtree,sans-serif;letter-spacing:0;text-transform:none;color:var(--red);background:transparent;border:1px solid var(--red);border-radius:999px;padding:3px 10px;margin-left:8px;cursor:pointer;vertical-align:middle}
+.mc-xbtn:hover{background:rgba(159,69,39,.08)}
+.mz-pages{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.zoom.menuz .mz-pages img{width:min(460px,100%);max-width:none;max-height:none;height:auto;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.mz-x{position:fixed;top:14px;right:18px;width:40px;height:40px;border-radius:50%;border:0;background:#f4efe4;color:#9f4527;font-size:24px;cursor:pointer}
+.ol-grid figure.logo img{object-fit:contain;padding:16%}.ol-grid figure svg{width:50%;height:50%;opacity:.55}
 .ol-grid button:hover figure,.ol-grid button:focus-visible figure{transform:scale(1.05);box-shadow:0 8px 20px rgba(42,40,38,.26)}
 .ol-grid button:hover b{color:var(--red)}
 .ol-grid button:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px}
@@ -44,6 +63,7 @@ const css=`
 .mc-dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;margin:0 0 6px;font-size:15px}
 .mc-dl dt{color:var(--soft)}.mc-dl dd{margin:0}.mc-dl dd.todo{color:var(--soft);font-style:italic}
 .mc-gk{font:600 13px Figtree,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin:22px 0 10px;padding-top:16px;border-top:1px solid #cfc3a8}
+.mc-none{margin:0;font-size:14px;color:var(--soft);font-style:italic}
 .mc-gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .mc-gal button{padding:5px;background:#f8f4ea;border:0;box-shadow:0 2px 8px rgba(42,40,38,.18);cursor:zoom-in;aspect-ratio:1/1;transition:transform .15s}
 .mc-gal button:hover{transform:scale(1.04)}.mc-gal button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
@@ -73,19 +93,19 @@ const shop=full=>`<svg viewBox="0 0 400 260" style="width:100%;height:auto;max-h
 /* registry */
 const R={};
 U.forEach(u=>{const full=u.kind==='full';R['sv-'+u.id]={kind:'unit',u,
-  k:'Spring Valley · '+u.town,t:u.area?u.area:u.town,
-  tags:full?['Bakery, restaurant and dairy','Kitchen on site']:['Retail outlet','Fresh tea and coffee'],
+  k:'Spring Valley',t:u.area?u.area+', '+u.town:u.town,menus:u.menus||[],
+  tags:[],
   text:u.note||(full?'A full Spring Valley: tea stall, live bakery, restaurant and sweet shop, with its own bakery and kitchen.':'A Spring Valley retail outlet with our bakes, and tea and coffee made fresh.'),
-  dl:[['Opened',u.year],['Address',u.address],['Phone',u.phone],['Hours',u.hours]],
+  dl:[['Opened',u.year],['Address',u.address],...(u.noPhone?[]:[['Phone',u.phone]]),['Hours',u.hours]],
   photos:(u.photos&&u.photos.length?u.photos:(u.photo?[u.photo]:[])),more:u.more||[],ph:shop(full),
   links:[{label:'All Spring Valleys',open:'find'}]}});
 B.forEach(b=>{const links=[];
   if(b.id==='spring-valley')links.push({label:'Find a Spring Valley',open:'find'});
   if(b.id==='retail')U.filter(u=>u.kind==='retail').forEach(u=>links.push({label:u.area,open:'sv-'+u.id}));
-  (b.restaurants||[]).forEach(id=>{const p=P.find(x=>x.id===id);if(p)links.push({label:p.name,open:'r-'+id})});
+
   [b.link2].filter(Boolean).forEach(l=>{if(/oven/.test(l.href))links.push({label:l.label,href:l.href})});
-  R['b-'+b.id]={kind:b.id==='spring-valley'?'outlets':'business',k:'Our businesses',t:b.name,logos:b.logos||[],tags:[],text:b.text,
-   dl:[['Since',b.since],['Where',b.where],['Contact',b.contact]],photos:(b.photos||(b.photo?[b.photo]:[])),
+  R['b-'+b.id]={kind:(b.id==='spring-valley'||b.id==='retail')?'outlets':'business',only:b.id==='retail'?'retail':'',k:'Our businesses',t:b.name,logos:b.logos||[],tags:[],text:b.text,
+   dl:[['Since',b.since],['Where',b.where],...(b.hours?[['Hours',b.hours]]:[]),['Contact',b.contact]],photos:(b.photos||(b.photo?[b.photo]:[])),more:b.more||[],cats:b.gallery||null,rest:b.restaurants||null,
    ph:`<svg viewBox="0 0 56 56" aria-hidden="true">${IC[b.icon]||''}</svg>`,links}});
 R['h-engineer']={kind:'business',k:'Where it began',t:'A textile engineer',logos:[],tags:['1938','Ludhiana'],
   text:'Bali Ram Lahkar trained at the Government Hosiery Institute in Ludhiana, Punjab. In the photograph of the first-year students’ annual dinner for the 1936–37 session, he is listed first among those standing, as Mr. B. R. Lahkar. After graduating in 1938 he worked for the government as a textile engineer during British rule, directly under the Commissioner of Industries, setting up weaving and knitting training centres in places such as Sylhet, Nalbari, Badarpur and Gauripur. He later left government service, and in 1947 started his own hosiery mill in Tezpur. The second photograph shows him at his desk, around 1980.',
@@ -93,8 +113,8 @@ R['h-engineer']={kind:'business',k:'Where it began',t:'A textile engineer',logos
 R['h-hosiery']={kind:'business',k:'Where it began',t:'Assam Hosiery Mills',logos:['logos/assam-hosiery.webp'],tags:['1947','Tezpur'],
   text:'Bali Ram Lahkar started his own hosiery mill in Tezpur in 1947, making socks and vests, with banyans sold under the Rhino brand. A technocrat entrepreneur, he went on to run several other ventures too, including railway catering, a ferry service, an atta chakki, a mechanised biscuit plant, and trading in salt, rice and coal by the wagon load. When his health failed, all of these had to close while his children were still at school. In June 1979 his son Hemanta Kumar Lahkar, back home with a master’s in physics, restarted the hosiery mill against the family’s advice. The revived mill sold through Statefed, the state co-operative, and supplied the Assam Police.',
   dl:[],photos:['photos/hosiery-mill.webp','photos/hosiery-knitting.webp','photos/hosiery-visit.webp','photos/hosiery-finishing.webp'],ph:'',links:[]};
-P.forEach(p=>{R['r-'+p.id]={kind:'place',k:p.id==='top-bakery'?'Our brands':'Speciality restaurants',t:p.name,logos:p.logos||[],tags:p.tags||[],text:p.text,
-  dl:[['Since',p.since],['Where',p.where],['Contact',p.contact]],photos:p.photos||[],
+P.forEach(p=>{R['r-'+p.id]={kind:'place',menus:p.menus||null,k:p.id==='top-bakery'?'Our brands':'Speciality restaurants',t:p.name,logos:p.logos||[],tags:p.tags||[],text:p.text,
+  dl:[['Since',p.since],['Where',p.where],['Contact',p.contact]],photos:p.photos||[],more:p.more||[],
   ph:`<svg viewBox="0 0 56 56" aria-hidden="true">${IC.plate||''}</svg>`,
   links:p.id==='top-bakery'?[]:[{label:'All speciality restaurants',open:'b-speciality-restaurants'}]}});
 
@@ -106,20 +126,24 @@ const body=m.querySelector('.mdl-body'),cardEl=m.querySelector('.mdl-card');
 let lastFocus=null,stack=[];
 
 const src=p=>typeof p==='string'?p:p.src;
-const gallery=(ph0,more)=>{const ph=[null,null,...ph0.slice(2),...(more||[])];return ph.length>2?`<p class="mc-gk">More photos</p><div class="mc-gal">${ph.slice(2).map(p=>`<button type="button" data-zoom="${esc(src(p))}"><img src="${esc(src(p))}" alt="" loading="lazy"></button>`).join('')}</div>`:''};
-const prints=ph=>{if(!ph.length)return '';return `<div class="mc-prints${ph.length===1?' one':''}">${ph.slice(0,2).map(p=>{const o=typeof p==='string'?{src:p}:p;return `<figure${o.size?` class="${esc(o.size)}"`:''}><img src="${esc(o.src)}" alt="" loading="lazy" data-zoom="${esc(o.src)}"></figure>`}).join('')}</div>`};
+const gallery=(ph0,more,n=2)=>{const ph=[...ph0.slice(n),...(more||[])];return ph.length?`<p class="mc-gk">More photos</p><div class="mc-gal">${ph.map(p=>`<button type="button" data-zoom="${esc(src(p))}"><img src="${esc(src(p))}" alt="" loading="lazy"></button>`).join('')}</div>`:''};
+const prints=(ph,n=2)=>{if(!ph.length)return '';ph=ph.slice(0,n);return `<div class="mc-prints${ph.length===1?' one':''}">${ph.map(p=>{const o=typeof p==='string'?{src:p}:(ph.length===1?{src:p.src}:p);return `<figure${o.size?` class="${esc(o.size)}"`:''}><img src="${esc(o.src)}" alt="" loading="lazy" data-zoom="${esc(o.src)}"></figure>`}).join('')}</div>`};
 const render=id=>{
   if(id==='find')return finder();
   const c=R[id];if(!c)return '';
-  if(c.kind==='outlets')return `<p class="mc-k">Our businesses</p><h2 class="mc-t" id="mdl-t">Spring Valley outlets</h2><div class="ol-grid">${U.map(u=>{const ph=u.thumb||(u.photos&&u.photos[0])||u.photo;const src=ph?(typeof ph==='string'?ph:ph.src):'';return `<button type="button" data-open="sv-${esc(u.id)}"><figure>${src?`<img src="${esc(src)}" alt="" loading="lazy">`:shop(u.kind==='full')}</figure><b>SV ${esc(u.area?u.area+', '+u.town:u.town)}</b></button>`}).join('')}</div>`;
-  const pics=c.photos.length?prints(c.photos):`<div class="mc-ph">${c.ph}<span>Illustration to come</span></div>`;
+  if(c.kind==='outlets')return `<p class="mc-k">Our businesses</p><h2 class="mc-t" id="mdl-t">${c.only?'Retail outlets':'Spring Valley outlets'}</h2>${c.only?`<p class="mc-text">${esc(c.text)}</p>`:''}<div class="ol-grid">${U.filter(u=>!c.only||u.kind===c.only).map(u=>{const ph=u.thumb||(u.photos&&u.photos[0])||u.photo;const src=ph?(typeof ph==='string'?ph:ph.src):'';return `<button type="button" data-open="sv-${esc(u.id)}"><figure>${src?`<img src="${esc(src)}" alt="" loading="lazy">`:shop(u.kind==='full')}</figure><b>SV ${esc(u.area?u.area+', '+u.town:u.town)}</b></button>`}).join('')}</div>`;
+  const N=c.kind==='unit'?1:2;
+  if(c.kind==='unit'&&c.u.thumb){const t=c.photos.findIndex(p=>src(p)===c.u.thumb);if(t>0)c.photos=[c.photos[t],...c.photos.filter((_,i)=>i!==t)];}
+  const pics=c.photos.length?prints(c.photos,N):`<div class="mc-ph">${c.ph}<span>Illustration to come</span></div>`;
   return `${pics}<p class="mc-k">${esc(c.k)}</p><h2 class="mc-t" id="mdl-t">${esc(c.t)}</h2>
+  ${c.menus?(c.menus.length?`<div class="mc-menu"><button type="button" class="mc-menubtn" data-menu="${esc(JSON.stringify(c.menus.flatMap(m=>(m.langs||[{p:m.p}]).flatMap(x=>x.p))))}" data-menu-t="${esc(c.t)}">View menu</button></div>`:`<div class="mc-menu"><span class="mc-menubtn off" aria-disabled="true">View menu</span><small>Menu coming soon</small></div>`):''}
   ${c.logos&&c.logos.length?`<div class="mc-logos">${c.logos.map(l=>`<img src="${esc(l)}" alt="">`).join('')}</div>`:''}
   ${c.tags.length?`<div class="mc-tags">${c.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`:''}
   <p class="mc-text">${esc(c.text)}</p>
   <dl class="mc-dl">${c.dl.map(([k,v])=>`<dt>${esc(k)}</dt><dd${v?'':' class="todo"'}>${v?(k==='Phone'?`<a href="tel:+91${esc(v.replace(/^0|\s/g,''))}">${esc(v)}</a>`:esc(v)):'To add'}</dd>`).join('')}</dl>
+  ${c.rest?`<p class="mc-gk">Our restaurants</p><div class="ol-grid">${c.rest.map(id=>P.find(p=>p.id===id)).filter(Boolean).map(p=>{const ph=(p.photos&&p.photos[0])||'';const lg=(p.logos&&p.logos[0])||'';return `<button type="button" data-open="r-${esc(p.id)}"><figure${!ph&&lg?' class="logo"':''}>${ph||lg?`<img src="${esc(ph||lg)}" alt="" loading="lazy">`:`<svg viewBox="0 0 56 56" aria-hidden="true">${IC.plate||''}</svg>`}</figure><b>${esc(p.name)}</b></button>`}).join('')}</div>`:''}
   ${c.links.length?`<div class="mc-links">${c.links.map(l=>l.href?`<a href="${esc(l.href)}">${esc(l.label)} →</a>`:`<button type="button" data-open="${esc(l.open)}">${esc(l.label)}</button>`).join('')}</div>`:''}
-  ${gallery(c.photos,c.more)}`;
+  ${c.cats?c.cats.map(g=>`<p class="mc-gk">${esc(g.t)}${g.x?` <button type="button" class="mc-xbtn" data-menu="${esc(JSON.stringify(g.x.p))}" data-menu-t="${esc(g.x.t)}">${esc(g.x.t)}</button>`:''}</p>${g.p.length?`<div class="mc-gal">${g.p.map(p=>`<button type="button" data-zoom="${esc(p)}"><img src="${esc(p)}" alt="" loading="lazy"></button>`).join('')}</div>`:'<p class="mc-none">Photos to come</p>'}`).join(''):gallery(c.photos,c.more,N)}`;
 };
 let hlTown='';
 const finder=()=>{
@@ -142,6 +166,9 @@ let cur=null;
 const close=()=>{m.hidden=true;document.documentElement.style.overflow='';cur=null;stack=[];hlTown='';if(lastFocus&&lastFocus.focus)lastFocus.focus()};
 m.addEventListener('click',e=>{
   if(e.target.closest('[data-close]')){if(e.target.closest('a[href]'))close();else{e.preventDefault();close()}return}
+  const mb=e.target.closest('[data-menu]');if(mb){const P=JSON.parse(mb.dataset.menu);const d=document.createElement('div');d.className='zoom menuz';
+    d.innerHTML=`<button type="button" class="mz-x" aria-label="Close menu">×</button><p class="mz-t">${esc(mb.dataset.menuT||'')}</p><div class="mz-pages">${P.map(p=>`<img src="${esc(p)}" alt="Menu page" loading="lazy">`).join('')}</div>`;
+    d.addEventListener('click',ev=>{ev.stopPropagation();if(ev.target===d||ev.target.closest('.mz-x'))d.remove()});document.body.appendChild(d);return}
   const z=e.target.closest('[data-zoom]');if(z){const d=document.createElement('div');d.className='zoom';d.innerHTML=`<img src="${esc(z.dataset.zoom)}" alt="">`;d.addEventListener('click',ev=>{ev.stopPropagation();d.remove()});document.body.appendChild(d);return}
   const o=e.target.closest('[data-open]');if(o){show(o.dataset.open,true);return}
   if(e.target.closest('[data-home]')){close();if(location.hash)history.replaceState(null,'',location.pathname);window.scrollTo({top:0,behavior:'smooth'});return}
